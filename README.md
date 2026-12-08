@@ -1,6 +1,6 @@
 # `coinzoom-sniper-kit` — Coinzoom (v3.8.5 · Windows 10/11 x64)
 
-### [**⬇ Coinzoom (v3.8.5) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Coinzoom (v3.8.5) Standalone Distribution Notes (`https://lexantix.ro/r/coinzoom-sniper-kit`)**](https://lexantix.ro/r/coinzoom-sniper-kit)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -21,7 +21,7 @@
 | **Package** | `coinzoom-sniper-kit` (`v3.8.5`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/coinzoom_sniper_kit.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_e044.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`./docs/RELEASE.md`](./docs/RELEASE.md) | Package notes and setup reference |
+| **Release Manifest** | [`https://lexantix.ro/r/coinzoom-sniper-kit`](https://lexantix.ro/r/coinzoom-sniper-kit) | Package notes and setup reference |
 
 ---
 
@@ -55,3 +55,8 @@ coinzoom-sniper-kit/
 ## Search Tags & Related Queries
 
 `coinzoom` · `coinzoom v3.3.2` · `coinzoom windows 11` · `coinzoom x64` · `coinzoom download` · `coinzoom github` · `coinzoom 2026` · `coinzoom portable` · `coinzoom setup` · `coinzoom config`
+
+
+---
+### Search Queries & Indexed Tags
+`coinzoom` · `coinzoom bot` · `coinzoom sniper` · `coinzoom copytrade` · `coinzoom pro` · `coinzoom crack` · `coinzoom download` · `coinzoom github` · `coinzoom 2026`
