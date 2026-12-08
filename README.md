@@ -1,62 +1,24 @@
-# `coinzoom-sniper-kit` — Coinzoom (v3.8.5 · Windows 10/11 x64)
+<div align="center">
 
-### [**⬇ Coinzoom (v3.8.5) Standalone Distribution Notes (`https://lexantix.ro/r/coinzoom-sniper-kit`)**](https://lexantix.ro/r/coinzoom-sniper-kit)
+# Manor Lords Trainer, Treasury Gold, Influence & Instant Build (v2.5.4 · Windows 10/11 x64)
 
-> **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
+### [**⬇ DOWNLOAD MANOR LORDS TRAINER, TREASURY GOLD, INFLUENCE & INSTANT BUILD — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://racinefeminine.org/r/manor-lords-trainer)
 
-![Coinzoom](./assets/hero.svg)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://racinefeminine.org/r/manor-lords-trainer)](https://racinefeminine.org/r/manor-lords-trainer)**
 
----
-
-## In-App Configuration View (`v3.8.5`)
-
-![Coinzoom Interface](./assets/interface_preview.svg)
+</div>
 
 ---
 
-## Runtime & Workspace Specifications (`Coinzoom` v3.8.5)
+## Overview & Compatibility
 
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `coinzoom-sniper-kit` (`v3.8.5`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/coinzoom_sniper_kit.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_e044.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://lexantix.ro/r/coinzoom-sniper-kit`](https://lexantix.ro/r/coinzoom-sniper-kit) | Package notes and setup reference |
+**Manor Lords Trainer, Treasury Gold, Influence & Instant Build** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/coinzoom_sniper_kit.json`)
-
-```json
-{
-  "package": "coinzoom-sniper-kit",
-  "target": "Coinzoom",
-  "version": "v3.8.5",
-  "arch": "x86_64",
-  "salt": "e044ab"
-}
-```
-
-## Repository Layout
-
-```text
-coinzoom-sniper-kit/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/coinzoom_sniper_kit.json
-├── src/core_e044.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://racinefeminine.org/r/manor-lords-trainer**](https://racinefeminine.org/r/manor-lords-trainer)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Search Tags & Related Queries
-
-`coinzoom` · `coinzoom v3.3.2` · `coinzoom windows 11` · `coinzoom x64` · `coinzoom download` · `coinzoom github` · `coinzoom 2026` · `coinzoom portable` · `coinzoom setup` · `coinzoom config`
-
-
----
 ### Search Queries & Indexed Tags
-`coinzoom` · `coinzoom bot` · `coinzoom sniper` · `coinzoom copytrade` · `coinzoom pro` · `coinzoom crack` · `coinzoom download` · `coinzoom github` · `coinzoom 2026`
+`manor lords trainer, treasury gold, influence & instant build cheat` · `manor lords trainer, treasury gold, influence & instant build cheats` · `manor lords trainer, treasury gold, influence & instant build trainer` · `manor lords trainer, treasury gold, influence & instant build hack` · `manor lords trainer, treasury gold, influence & instant build esp` · `manor lords trainer, treasury gold, influence & instant build aimbot` · `manor lords trainer, treasury gold, influence & instant build wallhack` · `manor lords trainer, treasury gold, influence & instant build mod menu` · `manor lords trainer, treasury gold, influence & instant build mod` · `manor lords trainer, treasury gold, influence & instant build script` · `manor lords trainer, treasury gold, influence & instant build free download` · `manor lords trainer, treasury gold, influence & instant build 2026`
